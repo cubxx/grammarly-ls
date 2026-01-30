@@ -1,0 +1,5 @@
+In global politics language education influences power dynamics, nations that promote multilingualism often have advantage in diplomatic negotiations and cross-cultural dialogue but the dominance of English in international communication raises questions about linguistic justice and preservation of minority languages, while English proficiency offers tangible benefits it is important to support linguistic diversity so smaller languages and the cultures they embody do not disappear.
+
+Furthermore educators must consider how language policies affect identity and belonging for many learners language is deeply tied to heritage family history and self-expression.
+Policies that prioritize only one dominant language can unintentionally marginalize speakers of other languages leading to cultural erosion and social exclusion.
+Inclusive language education frameworks recognizes multiple languages and encourage learners to value their native linguistic heritage while acquiring additional languages.

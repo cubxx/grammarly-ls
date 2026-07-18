@@ -7,11 +7,9 @@ import {
   createConnection,
   Diagnostic,
   DiagnosticSeverity,
-  NotificationType,
   ProgressType,
   TextDocuments,
   TextDocumentSyncKind,
-  TextEdit,
 } from 'vscode-languageserver/node';
 
 type LooseObject = { [K: string]: any };
@@ -63,7 +61,7 @@ class Grammarly {
         L.info(`ws recv: ${e.data}`);
       } else if ('code' in e) {
         L.info(`ws close: ${e.code} ${e.reason}`);
-        this.connect();
+        e.code !== 1000 && this.connect();
       } else {
         L.error(`ws error`);
       }
